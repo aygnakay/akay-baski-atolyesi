@@ -1,0 +1,25 @@
+#sumBox{display:flex;justify-content:space-between;align-items:center;background:#e4f0e9;border-radius:12px;padding:15px 14px;margin-top:14px;font-size:17px;color:#194c43}
+#cart .amount{color:#1b554a;font-weight:650;font-size:16px}
+#cart article{display:flow-root}
+@media(min-width:861px) and (max-width:1170px){
+ .bar nav a{font-size:14px;gap:6px;padding:11px 9px}
+ nav .short{display:inline}nav .long{display:none}
+ #share span{display:none}
+}
+@media(min-width:861px) and (max-width:960px){.bar nav a{font-size:13px;padding-inline:5px;gap:3px}.bar h1{font-size:19px}}
+@media(max-width:860px){.bar nav{width:100%}.bar nav a{flex:1;font-size:14px;gap:4px;padding-inline:3px}nav .short{display:inline}nav .long{display:none}}
+@media(max-width:570px){.bar nav a{font-size:13px;min-width:0;padding:7px 0}.bar nav a:nth-child(3){flex:1.21}}
+@media(max-width:350px){.bar nav a{font-size:12px}}
+
+.bar{max-width:1380px}.bar nav a{white-space:nowrap}.bar a[href="#mini"]{white-space:nowrap}
+@media(min-width:1171px){.bar nav a{padding-inline:10px;gap:6px}.bar{padding-inline:18px;gap:9px}}
+@media(min-width:861px) and (max-width:1280px){nav .long,#share span{display:none}nav .short{display:inline}.bar{gap:7px;padding-inline:12px}.bar nav a{padding-inline:6px}}
+@media(max-width:860px){.bar{max-width:635px}}
+@media(max-width:395px){.bar nav a{font-size:11.5px}.bar{padding-inline:6px}.bar nav{gap:2px}}
+@media(max-width:570px){.bar nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}.bar nav a{flex-direction:row;align-items:center;min-height:32px;gap:4px}.bar nav a svg{width:16px;height:16px}}
+
+.bar h1{font-size:19px;letter-spacing:-.6px}.bar{max-width:1640px}
+@media(max-width:1750px){header .bar{display:flex;flex-flow:row wrap;justify-content:space-between;max-width:1180px;gap:8px;padding:10px 15px}header .bar nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));order:3;width:100%;max-width:none}header .bar nav a{gap:4px;padding:9px 2px;font-size:14px;flex-direction:row}}
+@media(max-width:1210px){header .bar nav .long{display:none}header .bar nav .short{display:inline}}
+@media(max-width:830px){header .bar nav{grid-template-columns:repeat(4,minmax(0,1fr))}header .bar nav a{font-size:13px;min-height:34px;padding:5px 0}header .bar nav a svg{width:16px;height:16px}}
+@media(max-width:560px){header .bar{padding:8px;gap:6px}header .bar h1{font-size:15px;white-space:normal;line-height:1.1;max-width:160px;gap:6px}header .bar h1 svg{width:28px;flex:none}header .bar nav a{font-size:12px;gap:3px}header .bar nav a svg{display:none}header .bar .owner-actions{width:100%}header .bar #share span{display:none}}

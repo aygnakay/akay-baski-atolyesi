@@ -1,0 +1,42 @@
+{
+ "prices": {
+  "M": 14900,
+  "L": 17900,
+  "K": 5900,
+  "S": 40000,
+  "T": 32000,
+  "F": 12000,
+  "N": 5900,
+  "custom": {
+   "A:octopus": 9900,
+   "D:0": 7900,
+   "A:lion": 9900,
+   "A:dinosaur": 9900,
+   "A:elephant": 9900,
+   "B:heart": 1200,
+   "A:tiger": 9900,
+   "A:eagle": 9900,
+   "I:5": 8900,
+   "A:butterfly": 9900,
+   "A:maine-coon": 9900,
+   "A:norwegian": 9900,
+   "I:0": 8900,
+   "B:paw": 1200,
+   "A:pomeranian": 9900,
+   "A:poodle": 9900,
+   "D:1": 7900,
+   "D:7": 7900,
+   "A:shih-tzu": 9900,
+   "A:squirrel": 9900,
+   "D:9": 7900,
+   "B:round": 1000,
+   "A:giraffe": 9900
+  },
+  "I": 7900,
+  "A": 8900,
+  "D": 6900,
+  "B": 900
+ },
+ "whatsapp": "905384499095",
+ "revision": "v1"
+}

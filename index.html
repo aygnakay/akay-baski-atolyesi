@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AKAY BASKI ATÖLYESİ ile nişan buketi, masa isimliği, buzdolabı magneti, kalem süsü, tasma isimliği, harf boncukları ve 34 mini 3D, 80 hayvan figürlü ve 10 dinî motifli anahtarlık tasarla. Tasarımını sepete ekle ve WhatsApp ile sipariş ver.">
+<title>AKAY BASKI ATÖLYESİ</title>
+<meta name="claude:search" content="Kişiye özel 3D baskı ürünleri tasarlama ve sipariş mağazası. Tasma isimliği, harf boncukları, figürlü anahtarlık, motifler, mini 3D figürler, kalem süsü, set ve nişan buketi tasarlanır, sepete eklenir ve sipariş WhatsApp mesajıyla gönderilir.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;display:flex;flex-direction:column;height:100vh;height:100dvh;background:#f7f6f3;color:#1b3833;font-family:"Segoe UI",Arial,sans-serif}
+header{background:#fffefa;border-bottom:1px solid #e4e2dc}
+.bar{max-width:1210px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px clamp(16px,3vw,35px)}
+h1{display:flex;align-items:center;gap:10px;margin:0;font-size:24px;font-weight:730;letter-spacing:-1px;white-space:nowrap}
+h1 svg{width:39px;height:39px;transform:rotate(-10deg)}
+nav{display:flex;gap:4px;background:#f1f1ea;border-radius:15px;padding:4px}
+a{display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-size:15px;font-weight:600;color:#3e514e;border-radius:11px;padding:11px 18px}
+a:hover{background:#e1e8e0}
+a[aria-current]{background:#1c584f;color:white;box-shadow:0 2px 4px #17302e24}
+a:focus-visible{outline:3px solid #c37932;outline-offset:2px}
+a svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+main{flex:1;min-height:0}
+iframe{display:block;width:100%;height:100%;border:0}
+[hidden]{display:none}
+.short{display:none}
+@media(max-width:570px){.short{display:inline}}
+@media(max-width:860px){.bar{flex-direction:column;gap:10px;padding:10px 12px}h1{font-size:21px;gap:7px}h1 svg{width:30px;height:30px}nav{width:100%;max-width:610px}a{flex:1;padding:10px 3px;gap:5px;font-size:14px}}
+@media(max-width:570px){a{flex-direction:column;font-size:13px;gap:3px;padding:6px 0}a svg{width:20px;height:20px}.long{display:none}}
+@media(max-width:355px){a{font-size:12px}.bar{padding:8px 5px}}
+
+body{overflow:hidden}
+main{display:flex;flex-direction:column}
+main>section{display:block;flex:1;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+main>section[hidden]{display:none}
+nav a{touch-action:manipulation}
+.bar{gap:12px}
+button{cursor:pointer;font:600 14px "Segoe UI",Arial,sans-serif;color:#1c584f;background:#fffefa;border:1px solid #cfded6;border-radius:12px;padding:11px 15px;display:flex;align-items:center;gap:7px}
+button:hover{background:#e9f3ed}
+button svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;width:19px;height:19px}
+#notice{position:fixed;z-index:4;bottom:24px;left:50%;transform:translateX(-50%);background:#173c35;color:white;padding:12px 18px;border-radius:14px;box-shadow:0 5px 20px #0002;text-align:center;max-width:94vw;width:max-content}
+#notice:empty{display:none}
+@media(min-width:861px) and (max-width:1030px){a{padding:11px 9px}button{padding:11px 8px}h1{font-size:21px}}
+@media(max-width:860px){.bar{display:grid;grid-template-columns:1fr auto;max-width:635px;gap:8px}nav{grid-row:2;grid-column:1/-1}#share{grid-row:1;grid-column:2;padding:8px 11px}h1{font-size:20px}}
+@media(max-width:400px){.bar{padding:8px}nav a{font-size:13px}}
+@media(max-width:340px){nav a{font-size:12px}#share{padding:8px}}
+
+.actions,.heading,.counter,.line{display:flex;align-items:center;gap:8px}
+.actions{grid-row:1;grid-column:2}
+@media(min-width:861px){.bar{max-width:1310px;padding-inline:16px}nav a{padding:10px 12px}}
+#cartOpen,#whatsapp{color:white;background:#1c584f;border-color:#1c584f}
+#cartOpen:hover,#whatsapp:hover{background:#15433c}
+#count{min-width:22px;padding:3px 5px;font-size:13px;background:#fff2cd;color:#183e38;border-radius:20px}
+#cartOpen{padding:10px 12px}
+button:focus-visible,textarea:focus-visible{outline:3px solid #c37932;outline-offset:2px}
+#cart{color:#1b3833;background:#fffefa;border:0;padding:0 22px 18px;border-radius:22px;width:min(460px,96vw);max-height:90vh;max-height:90dvh;box-shadow:0 15px 60px #112d2933;overscroll-behavior:contain}
+#cart::backdrop{background:#0f29274f;backdrop-filter:blur(3px)}
+.heading{position:sticky;top:0;background:#fffefa;padding:15px 0;border-bottom:1px solid #e3e6df;justify-content:space-between}
+#cart h2{margin:0;font-size:24px;letter-spacing:-.8px}
+#closeCart{padding:4px 11px;font-size:22px}
+#cart h3{margin:0 0 6px;font-size:17px}
+#cart article{padding:17px 0;border-bottom:1px solid #e3e6df;overflow-wrap:anywhere}
+#cart p,#feedback{font-size:14px;line-height:1.5;color:#4a625b;margin:6px 0 12px}
+#cart .name{color:#183d37;font-size:16px;font-weight:600}
+.line{justify-content:space-between}
+.counter button,.remove{justify-content:center;padding:6px 12px;min-width:36px;min-height:36px}
+.counter button{font-size:18px}.counter strong{min-width:2ch;text-align:center}
+.counter button:disabled{opacity:.45;cursor:default}
+.remove{border:none;color:#923e2f}
+#cart label{display:block;font-weight:600;margin:16px 0 7px;font-size:15px}
+#cart small{font-weight:400}
+#cart textarea{width:100%;padding:11px;border:1px solid #cad8d3;border-radius:12px;font:16px "Segoe UI",sans-serif;resize:vertical}
+#whatsapp,#copyOrder,#continue{width:100%;justify-content:center;margin-top:8px;font-size:16px;min-height:44px}
+#continue{border:none;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+#feedback:empty{display:none}
+#card{padding:18px;border:none;color:#173c35;border-radius:20px;width:min(360px,94vw);max-height:94dvh}
+#card::backdrop{background:#143c3566}
+#card h2{margin:0;font-size:20px}#card .heading{justify-content:space-between}
+#card img{display:block;width:100%;max-height:54dvh;object-fit:contain;margin:12px 0;border-radius:14px}
+#sendCard,#sendURL{justify-content:center;width:100%;margin-top:8px}
+#sendCard{background:#1c584f;color:white}
+@media(max-width:1040px){#share span{display:none}#share{padding:10px}.bar{gap:8px}nav a{padding:9px;font-size:14px}}
+@media(min-width:861px) and (max-width:940px){h1{font-size:19px}nav a{font-size:13px;gap:4px;padding:9px 5px}}
+@media(max-width:570px){nav a{font-size:13px;padding:6px 0}.actions{gap:5px}#cartOpen{padding:7px 9px;gap:5px}#share{padding:8px}#cart{padding-inline:16px}}
+@media(max-width:365px){h1{font-size:17px;gap:4px}h1 svg{width:26px}nav a{font-size:12px}#cartOpen{padding:6px}#cartOpen svg{display:none}}
+
+#cart #buyer{width:100%;padding:11px;border:1px solid #cad8d3;border-radius:12px;font:16px "Segoe UI",sans-serif}
+#delivery{border:0;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+#delivery legend{font-weight:600;font-size:15px;margin-bottom:7px;padding:0}
+#cart #delivery label{display:flex;align-items:center;gap:8px;margin:0;font-weight:500;border:1px solid #cad8d3;border-radius:12px;padding:10px 14px;min-height:44px;cursor:pointer}
+#delivery label:has(input:checked){border-color:#1c584f;background:#e8f2e9}
+#delivery input{accent-color:#1c584f;width:18px;height:18px;margin:0}
+</style><link rel="stylesheet" href="./prices.css">
+<header>
+<div class="bar">
+<h1><svg viewBox="0 0 40 40" aria-hidden="true">
+<rect width="40" height="40" rx="13" fill="#1c584f"/>
+<g fill="#fff2cd"><ellipse cx="15" cy="11" rx="3" ry="4.6"/><ellipse cx="25" cy="11" rx="3" ry="4.6"/>
+<ellipse cx="8.6" cy="18" rx="2.8" ry="4.1" transform="rotate(-25 8.6 18)"/><ellipse cx="31.4" cy="18" rx="2.8" ry="4.1" transform="rotate(25 31.4 18)"/>
+<path d="M20 17c-4 0-10 7-10 11 0 6 7 3 10 3s10 3 10-3c0-4-6-11-10-11"/></g></svg>AKAY BASKI ATÖLYESİ</h1>
+<nav aria-label="Tasarım araçları">
+<a href="#isimlik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4a1 1 0 0 1 1-1h8l9 9a1.5 1.5 0 0 1 0 2l-7 7a1.5 1.5 0 0 1-2 0l-9-9Z"/><circle cx="8" cy="8" r="1.6"/><path d="m11 16 5-5"/></svg><span class="long">Tasma isimliği</span><span class="short">İsimlik</span></a>
+<a href="#boncuk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h2m18 0h2"/><rect x="3" y="6" width="9" height="12" rx="3"/><rect x="12" y="6" width="9" height="12" rx="3"/><path d="m5.6 14.5 1.9-5 1.9 5m-3-1.5h2.2m7.9-3v4m-2-2h4"/></svg><span class="long">Harf boncukları</span><span class="short">Boncuk</span></a>
+<a href="#anahtarlik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="3.5"/><path d="M12 7v4M5 16l.5-6 4 2a10 10 0 0 1 5 0l4-2 .5 6c0 7-14 7-14 0ZM9 16h.1m5.8 0h.1"/></svg><span class="long">Figürlü anahtarlık</span><span class="short">Anahtarlık</span></a>
+<a href="#motif"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 1 3 4 5-.1-.2 5 3 3-4 3-.1 4.5-4.5-.2L12 23l-3-3-4.8.1.2-4.6L1 12l3.4-3L4 4.5l5 .2Z"/><path d="M12 7a5 5 0 1 0 5 6 5 5 0 0 1-5-6Z"/></svg><span class="long">Dinî motifler</span><span class="short">Motifler</span></a><a href="#mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2.8 7v10l9.2 5 9.2-5V7L12 2Zm0 10L3 7m9 5 9-5m-9 5v10M7.5 4.5l9 5"/></svg><span class="long">Mini 3D</span><span class="short">Mini 3D</span></a><a href="#kalem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 21 1-5L17 3l4 4L8 20l-5 1Zm11-15 4 4M4 16l4 4"/></svg><span class="long">Kalem süsü</span><span class="short">Kalem</span></a><a href="#set"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19 10 4h2l7 15M6 13h10M2 19h6m7 0h6"/></svg><span class="long">İsimlik seti</span><span class="short">Set</span></a><a href="#buket"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10l8 11 8-11-8 4zM12 13V8M7 5a2.5 2.5 0 0 1 5-1 2.5 2.5 0 0 1 5 1 2.5 2.5 0 0 1-1 5l-4-2-4 2a2.5 2.5 0 0 1-1-5Z"/></svg><span class="long">Nişan buketi</span><span class="short">Buket</span></a></nav><div class="actions"><button type="button" id="share" aria-label="AKAY BASKI ATÖLYESİ bağlantısını paylaş"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M5 11H3v10h18V11h-2"/></svg><span>Paylaş</span></button><button type="button" id="cartOpen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16l1 14H3L4 7Zm4 2V6a4 4 0 0 1 8 0v3"/></svg>Sepet <b id="count" aria-live="polite">0</b></button></div>
+</div>
+</header>
+<main></main><dialog id="cart" aria-labelledby="cartTitle">
+  <div class="heading"><h2 id="cartTitle">Sepetim</h2><button id="closeCart" aria-label="Sepeti kapat">×</button></div>
+  <div id="items"></div>
+  <div id="checkout"><div id="sumBox"><strong>Ürün toplamı</strong><strong id="totalPrice" aria-live="polite"></strong></div><p>Kargo ve aksesuarlar dahil değildir.</p>
+    <label for="buyer">Adın soyadın</label>
+    <input id="buyer" maxlength="60" autocomplete="name" placeholder="Örn. Ayşe Yılmaz">
+    <fieldset id="delivery"><legend>Teslimat</legend>
+      <label><input type="radio" name="delivery" value="Elden teslim" checked> Elden teslim</label>
+      <label><input type="radio" name="delivery" value="Kargo"> Kargo</label>
+    </fieldset>
+    <label for="note">Sipariş notu <small>(isteğe bağlı)</small></label>
+    <textarea id="note" maxlength="300" rows="2" placeholder="Örn. İsimlik için farklı bir renk istiyorum."></textarea>
+    <p><span id="recipientHelp"></span> Tasarım bilgileri ve isimliğe yazdığın numara mesaja eklenir. Teslimat için satıcıyla görüş.</p>
+    <a id="whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp’ta fiyat iste</a>
+    <button id="copyOrder">Sipariş metnini kopyala</button>
+    <div id="feedback" role="status"></div>
+    <textarea id="manual" hidden readonly aria-label="Kopyalanacak sipariş metni" rows="5"></textarea>
+    <a id="directChat" hidden target="_blank" rel="noopener noreferrer">Satıcının WhatsApp sohbetini aç</a>
+  </div>
+  <button id="continue">Tasarıma devam et</button>
+</dialog>
+<div id="notice" role="status"></div><template id="tpl-buket"></template><template id="tpl-set"></template><template id="tpl-kalem"></template><template id="tpl-mini"></template><template id="tpl-isimlik"><style>
+*{box-sizing:border-box}
+:host{margin:0;color:#252133;background:#f7f6f3;font:16px "Segoe UI",Arial,sans-serif}
+main{max-width:1120px;margin:auto;padding:clamp(18px,3vw,38px)}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+header a{font-size:14px;font-weight:600;color:#69385e;text-underline-offset:4px}
+h1{font-size:clamp(28px,4vw,40px);letter-spacing:-1.5px;margin:0;font-weight:740}
+#shapes{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin-bottom:16px}
+#shapes button{display:flex;align-items:center;justify-content:center;gap:9px;color:#585066;min-height:60px;border:1px solid #e4e2de;border-radius:15px;background:white;font-weight:600}
+#shapes svg{width:35px;height:35px;flex-shrink:0}
+#shapes button:hover{border-color:#ac97b5}
+#shapes button[aria-pressed=true]{background:#33243f;color:#fff;border-color:#33243f}
+#shapes button[aria-pressed=true] svg{color:#ffabba}
+article{background:white;border:1px solid #e4e2de;border-radius:26px;overflow:hidden;display:grid;grid-template-columns:1.3fr 1fr;box-shadow:0 14px 40px #29203808}
+figure{margin:0;background:radial-gradient(ellipse at 44% 33%,#fffbf5,#eae1db);display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;min-width:0;padding:26px 0 46px}
+svg{width:100%;max-height:510px;display:block;overflow:visible}
+figcaption{position:absolute;bottom:24px;left:0;right:0;text-align:center;font-size:14px;color:#554f53;font-variant-numeric:tabular-nums}
+section{padding:clamp(20px,2.6vw,32px);min-width:0}
+label,legend{font-size:14px;font-weight:650;display:block;margin-bottom:7px}
+input,button,select{font:inherit;color:inherit}
+input:not([type=range]),select{width:100%;border-radius:10px;border:1px solid #d7d4db;padding:9px 12px;background:white;font-size:17px}
+select{font-size:14px;padding:8px;min-width:0}
+input:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #e47d97;outline-offset:2px}
+.type-controls{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;margin:9px 0 20px}
+.type-controls label{font-size:13px;font-weight:500;color:#655d71;margin-bottom:4px}
+.type-controls output{float:right;font-weight:650;color:#522951;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:34px;margin:0;display:block;accent-color:#713b6f;cursor:pointer}
+.field-title{display:flex;justify-content:space-between;align-items:baseline}
+.reset{color:#743563;font-size:12px;font-weight:600;padding:0 1px 4px}
+.reset:hover{text-decoration:underline}
+.reset:disabled{visibility:hidden}
+fieldset{padding:0;margin:0 0 19px;border:0}
+button{border:0;background:none;cursor:pointer}
+.sizes{display:flex;gap:8px}
+.sizes button{font-size:15px;flex:1;background:#f6f5f7;border-radius:9px;padding:11px 2px;border:1px solid transparent}
+.sizes button[aria-pressed=true]{color:#522951;background:#f8edf6;border-color:#975b90;font-weight:650}
+.colors{display:flex;gap:16px;padding:5px}
+.colors button{border-radius:50%;width:32px;height:32px;background:linear-gradient(130deg,var(--a) 50%,var(--b) 50%)}
+.colors button[aria-pressed=true]{outline:2px solid #3c2e43;outline-offset:3px}
+#save{width:100%;font-weight:650;background:#33243f;color:#fff;padding:15px;border-radius:12px}
+#save:hover{background:#523a60}
+#save:disabled{opacity:.45}
+p{font-size:14px;line-height:1.55;color:#675f6e;margin:15px 0 0}
+#warning{color:#9f461b;margin:0 0 12px}
+#warning:empty{display:none}
+footer{font-size:13px;color:#69636b;margin:17px 4px}
+@media(max-width:900px){#shapes{grid-template-columns:repeat(3,1fr)}#shapes button{min-height:48px;font-size:14px;gap:6px}#shapes svg{width:27px;height:27px}}
+@media(max-width:750px){main{max-width:540px}article{grid-template-columns:1fr}#view{height:250px}figure{padding:8px 0 37px}figcaption{bottom:15px;font-size:13px}h1{margin-bottom:15px}#shapes{gap:6px}#shapes button{padding:4px}}
+@media(max-width:365px){#shapes button{flex-direction:column;gap:1px;font-size:13px}.type-controls{gap:9px;grid-template-columns:1fr 1fr}select{font-size:13px}}
+
+  :host{display:block;font-size:16px}
+  select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%233a514b' stroke-width='1.7'/%3E%3C/svg%3E");background-position:right 10px center;background-size:12px 7px;background-repeat:no-repeat;padding-right:28px!important}
+  button{touch-action:manipulation}
+  #choices button{font-size:14px}
+  @media(max-width:1030px){#choices button{font-size:13px}}
+  @media(max-width:780px){input:not([type=range]),select,#filters input,#filters select{font-size:16px}legend,label{font-size:14px}main{padding-top:12px}}
+  @media(max-width:470px){#hero{height:196px}#view{height:202px}#stage{height:155px}#choices button{font-size:12px}#filters{grid-template-columns:1fr}.type-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+  @media(max-width:355px){main{padding:9px}section{padding:12px}#choices button{font-size:12px}}
+  </style><main>
+
+<div id="shapes" role="group" aria-label="İsimlik şekli"></div>
+<article>
+<figure><svg viewBox="-27 -26 54 53" role="img" aria-label="İsimliğin kabartmalı ön yüzü" id="view"></svg><figcaption id="size"></figcaption></figure>
+<section>
+<div class="field-title"><label for="name">Evcil hayvanın adı</label><button class="reset" id="nameReset" disabled>Boyutu sıfırla</button></div>
+<input id="name" maxlength="14" value="Mia" autocomplete="off" spellcheck="false" placeholder="İsim">
+<div class="type-controls">
+ <div><label for="nameFont">Yazı tipi</label><select id="nameFont" aria-label="İsim yazı tipi"></select></div>
+ <div><label for="nameHeight">Boyut <output id="nameValue" for="nameHeight"></output></label>
+ <input type="range" id="nameHeight" aria-label="İsim yüksekliği (mm)" step="0.1"></div>
+</div>
+<div class="field-title"><label for="phone">Telefon numarası</label><button class="reset" id="phoneReset" disabled>Boyutu sıfırla</button></div>
+<input id="phone" value="" maxlength="23" type="tel" autocomplete="off" placeholder="İsteğe bağlı">
+<div class="type-controls">
+ <div><label for="phoneFont">Yazı tipi</label><select id="phoneFont" aria-label="Telefon yazı tipi"></select></div>
+ <div><label for="phoneHeight">Boyut <output id="phoneValue" for="phoneHeight"></output></label>
+ <input type="range" id="phoneHeight" aria-label="Telefon yüksekliği (mm)" step="0.1"></div>
+</div>
+<fieldset><legend>Genişlik</legend>
+<div class="sizes"><button data-w="34">34 mm</button><button data-w="40.5" aria-pressed="true">40,5 mm</button><button data-w="46">46 mm</button></div></fieldset>
+<fieldset><legend>Renk seçimi</legend><div class="colors" id="colors"></div></fieldset>
+<p id="warning" role="status"></p>
+<button id="save">Sepete ekle</button><p class="orderHint">Yalnızca 3D baskı. Kargo ve aksesuarlar dahil değildir.</p>
+</section>
+</article>
+<footer>Telefon numarasını yalnızca isimlikte görünmesini istiyorsan yaz.</footer>
+</main></template>
+<template id="tpl-boncuk"><style>
+*{box-sizing:border-box}
+:host{font-family:"Segoe UI",Arial,sans-serif;color:#182f33;background:#f6f5ef;--teal:#115957;--line:#d9ded9}
+:host{margin:0}
+main{max-width:1250px;padding:clamp(15px,3.5vw,44px);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+header a{font-size:14px;font-weight:600;color:var(--teal);text-underline-offset:4px}
+h1{margin:0;font-size:clamp(29px,3.4vw,44px);font-weight:720;letter-spacing:-1.55px}
+article{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(345px,1fr);border-radius:25px;background:#fff;border:1px solid #dfdfd6;overflow:hidden;box-shadow:0 10px 44px #1c373109}
+section{min-width:0;padding:clamp(22px,2.7vw,34px)}
+button,input,select{font:inherit;color:inherit;min-width:0}
+button{cursor:pointer;border:0;background:transparent}
+button:hover{filter:brightness(.94)}
+:focus-visible{outline:3px solid #d28854;outline-offset:2px}
+[hidden]{display:none!important}
+label,legend,.label{display:block;font-size:14px;font-weight:650;margin:0 0 7px}
+fieldset{border:none;min-width:0;padding:0;margin:0 0 16px}
+input:not([type=range]),select{width:100%;padding:10px 11px;border-radius:10px;border:1px solid var(--line);background:white;font-size:15px;min-height:42px}
+#name{font-size:19px;font-weight:600}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.row>div{min-width:0}
+.range{width:100%;accent-color:var(--teal);margin:0;height:40px}
+output{font-variant-numeric:tabular-nums;float:right;font-weight:500}
+.switch{display:flex;background:#f0f2ef;gap:4px;padding:4px;border-radius:12px}
+.switch button{flex:1;border:1px solid transparent;padding:8px 7px;border-radius:9px;font-size:14px;font-weight:600;white-space:nowrap}
+.switch [aria-pressed=true]{color:#134d47;background:white;border-color:#e5e8e4;box-shadow:0 2px 4px #233d3010}
+#preview{display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:radial-gradient(ellipse at 55% 32%,#fffcf6,#eee7d9);padding:28px 0 24px;min-width:0}
+#views{background:#e7e2d8;width:min(305px,90%)}
+#shapes{gap:7px;padding:0;background:none}
+#shapes button{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:13px;padding:8px 1px;border:1px solid var(--line);background:#fff}
+#shapes svg{width:27px;height:27px;fill:currentColor}
+#shapes [aria-pressed=true]{background:#e4f3ed;border-color:#176563;color:#115957}
+#stage{height:clamp(245px,30vw,365px);width:100%;display:block}
+#summary{font-size:15px;text-align:center;font-weight:650;padding:0 15px}
+#sideCard{border-top:1px solid #d8d2c6;margin-top:23px;width:88%;display:flex;align-items:center;justify-content:center;gap:25px;padding:18px 0 0}
+#side{width:29%;max-width:145px;height:85px}
+#sideCard p{margin:4px 0;font-size:14px}
+#sideCard strong{font-size:15px}
+p,footer{margin:12px 0 0;color:#576866;font-size:13px;line-height:1.5}
+#colors{display:flex;align-items:center;gap:15px;padding:5px}
+#colors button{width:31px;height:31px;border-radius:50%;background:linear-gradient(135deg,var(--base) 50%,var(--ink) 50%);border:1px solid #26383518}
+#colors [aria-pressed=true]{outline:2px solid #183f3b;outline-offset:3px}
+#save{border-radius:11px;color:white;background:var(--teal);font-weight:650;padding:14px;width:100%}
+#save:disabled{opacity:.52;cursor:default}
+#output{margin-bottom:10px}
+#notice{color:#953c1a;margin:0 0 12px}
+#notice:empty{display:none}
+footer{margin:15px 2px 0}
+@media(max-width:850px){main{max-width:610px}article{grid-template-columns:1fr}#stage{height:205px}#preview{padding:16px 0}#sideCard{margin-top:16px;padding-top:12px;width:94%;gap:14px}#sideCard p{font-size:12px}#side{height:68px}h1{margin-bottom:14px}section{padding:20px}#summary{font-size:14px}}
+@media(max-width:390px){section{padding:16px}.row{gap:8px}select{font-size:14px;padding:8px 6px}label,legend{font-size:13px}.switch button{font-size:13px}#stage{height:170px}}
+
+  :host{display:block;font-size:16px}
+  select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%233a514b' stroke-width='1.7'/%3E%3C/svg%3E");background-position:right 10px center;background-size:12px 7px;background-repeat:no-repeat;padding-right:28px!important}
+  button{touch-action:manipulation}
+  #choices button{font-size:14px}
+  @media(max-width:1030px){#choices button{font-size:13px}}
+  @media(max-width:780px){input:not([type=range]),select,#filters input,#filters select{font-size:16px}legend,label{font-size:14px}main{padding-top:12px}}
+  @media(max-width:470px){#hero{height:196px}#view{height:202px}#stage{height:155px}#choices button{font-size:12px}#filters{grid-template-columns:1fr}.type-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+  @media(max-width:355px){main{padding:9px}section{padding:12px}#choices button{font-size:12px}}
+  </style><main>
+
+<article>
+<div id="preview">
+<div class="switch" role="group" aria-label="Ön izleme" id="views">
+<button aria-pressed="true" data-view="string">Dizili görünüm</button>
+<button aria-pressed="false" data-view="bed">Ayrı görünüm</button>
+</div>
+<svg id="stage" role="img" aria-label="Harf boncuklarının ön izlemesi"></svg>
+<div id="summary" aria-live="polite"></div>
+<div id="sideCard">
+<svg id="side" role="img" aria-label="Boncuğun yan görünümü ve ip geçişi"></svg>
+<div><strong id="hole"></strong><p id="dims"></p><p>Gövde 6 mm · Kabartma 0,6 mm</p></div>
+</div>
+</div>
+<section>
+<fieldset><label for="name">İsim</label>
+<input id="name" type="text" maxlength="20" spellcheck="false" autocomplete="off" value="Luna" placeholder="İsim yaz"></fieldset>
+<fieldset><legend>Harf boncuğunun şekli</legend>
+<div class="switch" id="shapes" role="group" aria-label="Harf boncuğunun şekli"></div>
+</fieldset>
+<fieldset><legend>Geçiş tipi</legend>
+<div class="switch" id="mode" role="group" aria-label="Geçiş tipi">
+<button aria-pressed="true" data-mode="cord">Yuvarlak ip</button>
+<button aria-pressed="false" data-mode="strap">Tasma kayışı</button>
+</div></fieldset>
+<div class="row">
+<div><label for="width">Boncuk genişliği</label><select id="width"></select></div>
+<div id="cordRow"><label for="cord">İp çapı</label><select id="cord"><option value="1.5">1,5 mm</option><option value="2">2 mm</option><option selected value="2.5">2,5 mm</option><option value="3">3 mm</option></select></div>
+<div id="strapRow" hidden><label for="strap">Kayış genişliği</label><select id="strap"><option value="8">8 mm</option><option value="10" selected>10 mm</option><option value="12">12 mm</option><option value="15">15 mm</option><option value="20">20 mm</option></select></div>
+</div>
+<fieldset id="thickRow" hidden><label for="thickness">Kayış kalınlığı</label><select id="thickness"><option value="1">1 mm</option><option value="1.5">1,5 mm</option><option selected value="2">2 mm</option><option value="2.5">2,5 mm</option></select></fieldset>
+<div class="row">
+<div><label for="font">Yazı tipi</label><select id="font"><option value="nunito">Nunito</option><option value="barlow-condensed">Barlow Condensed</option><option value="roboto-slab">Roboto Slab</option><option value="archivo-black">Archivo Black</option><option value="playpen-sans">Playpen Sans</option></select></div>
+<div><label for="percent">Harf boyutu <output for="percent" id="pct"></output></label><input class="range" id="percent" type="range" min="65" max="100" value="90"></div>
+</div>
+<fieldset><legend>Uç boncukları</legend>
+<div class="switch" id="ends" role="group" aria-label="Uç boncukları"><button data-end="" aria-pressed="false">Yok</button><button data-end="🐾" aria-pressed="true">Pati</button><button data-end="♥" aria-pressed="false">Kalp</button></div>
+</fieldset>
+<fieldset><legend>Renk seçimi</legend><div id="colors"></div></fieldset>
+<p id="notice" role="status"></p>
+<select id="output" hidden></select>
+<button id="save">Sepete ekle</button><p class="orderHint">Yalnızca 3D baskı. Kargo ve aksesuarlar dahil değildir.</p>
+</section>
+</article>
+<footer>Her harf ayrı bir boncuktur. Geçiş payı 0,6 mm’dir. Genişlik seçenekleri şekle ve kayışa göre değişir. Kayışa dizmek için bir ucunun açık olması gerekir.</footer>
+</main></template>
+<template id="tpl-anahtarlik"><style>
+*{box-sizing:border-box}
+:host{color:#30291f;background:#f8f6f1;font-family:"Segoe UI",Arial,sans-serif;--line:#e1dcd2;--accent:#225f54}
+:host{margin:0}main{max-width:1210px;margin:auto;padding:clamp(16px,3vw,35px)}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+header a{font-size:14px;color:var(--accent);font-weight:600;text-underline-offset:4px}
+h1{font-size:clamp(28px,3.3vw,40px);letter-spacing:-1.45px;line-height:1.1;margin:0}
+article{background:white;display:grid;grid-template-columns:1.14fr 1fr;border:1px solid var(--line);border-radius:25px;overflow:hidden;box-shadow:0 10px 40px #4f39200a}
+figure{margin:0;background:radial-gradient(ellipse at 48% 36%,#fffaf1,#eee4d5);display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;gap:16px;padding:16px 0}
+#hero{width:100%;height:clamp(360px,40vw,525px);display:block}
+figcaption{text-align:center;padding:0 10px}#title{font-size:23px;font-weight:700;letter-spacing:-.55px}
+#measure{font-size:14px;color:#6b5e4d;margin-top:6px}
+section{padding:clamp(20px,2.55vw,32px);min-width:0}
+label,legend{font-size:14px;display:block;font-weight:650;margin-bottom:7px;padding:0}
+fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}
+input,select,button{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d49b52;outline-offset:2px}
+#choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;max-height:298px;overflow-y:auto;padding:2px 5px 2px 2px;scrollbar-color:#94aaa2 #f7f5f0;scrollbar-width:thin}
+#choices button[hidden],#choices:empty{display:none}
+#choices button{min-height:93px;overflow-wrap:anywhere}
+#filters{display:grid;grid-template-columns:1.15fr 1fr;gap:8px;margin-bottom:9px}
+#filters input,#filters select{min-width:0;font-size:14px}
+#total{color:#52706a;font-size:13px;font-weight:500;margin-left:6px}
+#empty{padding:17px;background:#f7f5f0;border-radius:12px;margin:0}
+#empty button{color:#225f54;text-decoration:underline;font-weight:600}
+#choices button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:1px solid var(--line);border-radius:13px;padding:6px 2px 8px;font-weight:600;font-size:13px;background:#fdfbf7;min-width:0;line-height:1.15}
+#choices button:hover{background:#f5f1e7}
+#choices [aria-pressed=true]{border-color:var(--accent);background:#e9f3ee;color:#194d42;box-shadow:inset 0 0 0 .5px var(--accent)}
+#choices svg{height:54px;width:69px}
+#choices button{font-size:12px}
+.row{display:grid;grid-template-columns:1.16fr 1fr;gap:12px;margin-bottom:16px}
+.row>div{min-width:0}
+input,select{border:1px solid #d8d4cd;border-radius:10px;background:white;width:100%;padding:10px 11px;font-size:15px;min-height:41px}
+#sizes{display:flex;gap:6px}
+#sizes button{background:#f7f5f0;flex:1;border:1px solid transparent;border-radius:9px;padding:9px 0;font-size:14px;font-weight:600}
+#sizes [aria-pressed=true]{background:#e9f3ee;color:#194d42;border-color:var(--accent)}
+#palettes{display:grid;grid-template-columns:repeat(8,max-content);gap:12px;padding:4px}
+#palettes button{height:29px;width:29px;flex-shrink:0;border-radius:50%;border:1px solid #40312619}
+#palettes [aria-pressed=true]{outline:2px solid #225f54;outline-offset:3px}
+#save{width:100%;background:var(--accent);font-size:16px;color:white;padding:14px;border-radius:12px;font-weight:650}
+#save:hover{background:#164d43}#save:disabled{opacity:.5}
+p{font-size:13px;color:#635c50;margin:12px 0 0;line-height:1.48}
+#warning{color:#95401b;margin:0 0 12px}#warning:empty{display:none}
+#layers{display:flex;gap:15px;flex-wrap:wrap;justify-content:center;color:#5a4f42;font-size:13px}
+#layers span{display:flex;align-items:center;gap:5px}i{width:14px;height:14px;border-radius:50%;display:block;border:1px solid #44342021}
+@media(max-width:1030px){article{grid-template-columns:1fr 1.04fr}#choices button{font-size:11px}#palettes{gap:10px}#palettes button{height:25px;width:25px}}
+@media(max-width:780px){main{max-width:555px}article{grid-template-columns:1fr}#hero{height:245px}figure{gap:9px;padding:12px 0 16px}#title{font-size:20px}#measure{font-size:13px}#choices svg{height:50px;width:60px}#choices button{font-size:11px}#layers{font-size:12px;gap:10px}.row{grid-template-columns:1fr 1fr;gap:8px}input,select{font-size:14px;padding:9px 7px}label{font-size:13px}}
+@media(max-width:450px){#choices{grid-template-columns:repeat(3,minmax(0,1fr))}#palettes{gap:12px 15px}}
+@media(max-width:385px){section{padding:13px}#palettes button{width:27px;height:27px}.row{grid-template-columns:1fr}#choices button{font-size:10.5px}}
+@media(max-width:450px){#palettes{justify-content:space-between;gap:12px 0}#filters{grid-template-columns:1fr}#choices{max-height:210px}#palettes button{width:24px;height:24px}}
+
+  :host{display:block;font-size:16px}
+  select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%233a514b' stroke-width='1.7'/%3E%3C/svg%3E");background-position:right 10px center;background-size:12px 7px;background-repeat:no-repeat;padding-right:28px!important}
+  button{touch-action:manipulation}
+  #choices button{font-size:14px}
+  @media(max-width:1030px){#choices button{font-size:13px}}
+  @media(max-width:780px){input:not([type=range]),select,#filters input,#filters select{font-size:16px}legend,label{font-size:14px}main{padding-top:12px}}
+  @media(max-width:470px){#hero{height:196px}#view{height:202px}#stage{height:155px}#choices button{font-size:12px}#filters{grid-template-columns:1fr}.type-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+  @media(max-width:355px){main{padding:9px}section{padding:12px}#choices button{font-size:12px}}
+  </style><main>
+
+<article>
+<figure>
+<svg id="hero" role="img" aria-label="Kabartmalı anahtarlık ön izlemesi"></svg>
+<figcaption><div id="title"></div><div id="measure"></div></figcaption>
+<div id="layers" style="display:none"></div>
+</figure>
+<section>
+<fieldset><legend>Figür seç <span id="total" role="status"></span></legend>
+<div id="filters">
+<select id="group" aria-label="Koleksiyon veya hayvan türü">
+<option value="all">Tüm hayvanlar</option>
+<option value="new">Yeni eklenenler</option>
+<option value="main">Ana koleksiyon</option>
+<option value="extra">Ek hayvanlar</option>
+<option value="Kedi">Kediler</option><option value="Köpek">Köpekler</option>
+<option value="Kuş">Kuşlar</option><option value="farm">Çiftlik hayvanları</option>
+<option value="Yaban">Yaban hayvanları</option><option value="Deniz">Deniz hayvanları</option>
+<option value="other">Diğer hayvanlar</option>
+</select>
+<input id="query" type="search" aria-label="Hayvan veya cins ara" placeholder="Cins veya hayvan ara" autocomplete="off">
+</div>
+<div id="choices"></div>
+<p id="empty" hidden>Bu aramayla eşleşen figür yok. <button id="reset">Tümünü göster</button></p>
+</fieldset>
+<div class="row">
+<div><label for="name">İsim (isteğe bağlı)</label><input id="name" type="text" placeholder="Örn. Badem" maxlength="12" spellcheck="false" autocomplete="off"></div>
+<div><label for="font">Yazı tipi</label><select id="font"><option value="nunito">Nunito</option><option value="barlow-condensed">Barlow Condensed</option><option value="roboto-slab">Roboto Slab</option><option value="archivo-black">Archivo Black</option><option value="playpen-sans">Playpen Sans</option></select></div>
+</div>
+<fieldset><legend>Toplam yükseklik</legend><div id="sizes"><button data-size="50">50 mm</button><button data-size="55" aria-pressed="true">55 mm</button><button data-size="60">60 mm</button><button data-size="70">70 mm</button></div></fieldset>
+<fieldset><legend>Renk seçimi</legend><div id="palettes"></div></fieldset>
+<p id="warning" role="status"></p><button id="save">Sepete ekle</button><p class="orderHint">Yalnızca 3D baskı. Kargo ve aksesuarlar dahil değildir.</p>
+</section>
+</article>
+</main></template>
+<template id="tpl-motif"><style>
+*{box-sizing:border-box}:host,body{background:#f7f6f3;color:#223934;font:16px "Segoe UI",Arial,sans-serif}
+main{max-width:1180px;padding:clamp(14px,3vw,34px);margin:auto}
+article{display:grid;grid-template-columns:1fr 1.1fr;background:white;border-radius:22px;overflow:hidden;border:1px solid #e1ded5}
+figure{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(#fffdf7,#efe7d9);padding:26px 12px;gap:18px}
+#hero{width:92%;height:clamp(320px,35vw,450px);filter:drop-shadow(0 6px 5px #44301f40)}
+figcaption{text-align:center}#title{font:600 26px Georgia,serif}#size{margin-top:6px;font-size:15px;color:#645744}
+section{padding:clamp(16px,2.5vw,30px);min-width:0}h2{font-size:21px;letter-spacing:-.4px;margin:0 0 16px}h3{font-size:15px;margin:18px 0 10px}
+#choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+button{border-radius:12px;border:1px solid #e4e0d7;background:#fdfbf7;font:600 14px "Segoe UI",Arial,sans-serif;color:#233931;cursor:pointer;display:grid;justify-items:center;gap:6px;padding:9px 3px}
+#choices button:hover{background:#f4efe4}#choices [aria-pressed=true]{border-color:#225f54;background:#e9f3ee;box-shadow:inset 0 0 0 .5px #225f54}
+#choices svg{width:100%;height:66px}#colors{display:flex;gap:15px;padding:4px}
+#colors button{width:32px;height:32px;border-radius:50%}#colors [aria-pressed=true]{outline:2px solid #21594d;outline-offset:3px}
+#save{margin-top:15px;background:#205d51;font-size:16px;color:#fff;width:100%;padding:15px;border:0}
+@media(max-width:780px){main{max-width:555px}article{grid-template-columns:1fr}#hero{height:185px}figure{padding:15px;gap:12px}#title{font-size:22px}#choices svg{height:54px}#choices button{font-size:13px}h2{font-size:18px}}
+@media(max-width:360px){section{padding:11px}#choices{gap:5px}#choices button{font-size:12px}}
+</style>
+<main><article><figure><svg id="hero" role="img" aria-label="Seçili motif"></svg><figcaption><div id="title"></div><div id="size"></div></figcaption></figure>
+<section><h2>Dinî motifli anahtarlıklar</h2><div id="choices"></div><h3>Renk seçimi</h3><div id="colors"></div><button id="save">Sepete ekle</button></section>
+</article></main>
+</template><script src="./ayarlar.js"></script><script src="./prices.js"></script><script src="./sepet.js"></script><script src="./app.js"></script></html>
