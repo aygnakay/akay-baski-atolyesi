@@ -3,14 +3,20 @@ const basket=byCartId('cart');
 const lines=byCartId('items');
 let cart=[];
 try{const saved=JSON.parse(localStorage.getItem('pati-cart-v1'));if(Array.isArray(saved))cart=saved}catch{}
+function retired(code){
+  const [kind,id]=code;
+  return kind==='N'||(kind==='C'&&[1,2,5,8].includes(+id))||(kind==='Y'&&[1,2].includes(+id));
+}
 function refresh(){
   const total=cart.reduce((n,row)=>n+row.qty,0);
   byCartId('count').textContent=total;
   byCartId('cartTitle').textContent=total?'Sepetim ('+total+')':'Sepetim';
   byCartId('checkout').hidden=total===0;
   byCartId('totalPrice').textContent=totalText();
-  byCartId('whatsapp').textContent=rates?'WhatsApp ile sipariş ver':'WhatsApp’ta fiyat iste';
+  byCartId('whatsapp').textContent=hasFullPrice()?'WhatsApp ile sipariş ver':'WhatsApp’ta fiyat iste';
   setLink();
+  byCartId('whatsapp').hidden=cart.some(r=>retired(r.design.code));
+  byCartId('copyOrder').hidden=byCartId('whatsapp').hidden;
   byCartId('recipientHelp').textContent=orderNumber?'Satıcının WhatsApp sohbetinde mesajı kontrol edip Gönder’e dokun.':'WhatsApp’ta satıcıyı seçip mesajı gönder.';
   byCartId('directChat').hidden=true;
   if(!total)byCartId('note').value='';
@@ -40,8 +46,9 @@ function openCart(){
   if(!cart.length)elem('p',lines,'Sepetin boş. Tasarımını seçip “Sepete ekle” düğmesine dokun.');
   for(const row of cart){
     const d=row.design,box=elem('article',lines,'');
+    if(retired(d.code))elem('p',box,'Bu ürün artık satışta yok. Devam etmek için sepetten kaldır.');
     elem('h3',box,d.title);
-    if(!['D','M'].includes(d.code[0]))elem('p',box,[d.name,d.phone].filter(Boolean).join(' · ')||'Yazısız','name');
+    if(!['D','M','C'].includes(d.code[0]))elem('p',box,[d.name,d.phone].filter(Boolean).join(' · ')||'Yazısız','name');
     elem('p',box,d.info.join(' · '));
     const amount=elem('p',box,rowText(row),'amount');
     const line=elem('div',box,'','line'),counter=elem('div',line,'','counter');
@@ -69,7 +76,7 @@ function orderText(){
     d.info.join(' · ')+' · '+rowText({qty,design:d}),
     'PA1/'+d.code.join('/')
   ].join('\n'));
-  return [rates?'Merhaba, AKAY BASKI ATÖLYESİ’nde bu ürünleri sipariş etmek istiyorum.':'Merhaba, bu ürünler için fiyat ve teslimat bilgisi alabilir miyim?',buyer()?'Ad · '+buyer():'','Teslimat · '+delivery(),...parts,'Ürün toplamı · '+totalText()+' (kargo ve aksesuarlar hariç)',note?'Notum · '+note:''].filter(Boolean).join('\n\n');
+  return [hasFullPrice()?'Merhaba, AKAY BASKI ATÖLYESİ’nde bu ürünleri sipariş etmek istiyorum.':'Merhaba, bu ürünler için fiyat ve teslimat bilgisi alabilir miyim?',buyer()?'Ad · '+buyer():'','Teslimat · '+delivery(),...parts,'Ürün toplamı · '+totalText()+' (kargo ve aksesuarlar hariç)',note?'Notum · '+note:''].filter(Boolean).join('\n\n');
 }
 function waLink(){return 'https://wa.me/'+orderNumber+'?text='+encodeURIComponent(orderText())}
 function setLink(){byCartId('whatsapp').href=waLink()}

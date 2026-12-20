@@ -23,3 +23,10 @@
 @media(max-width:1210px){header .bar nav .long{display:none}header .bar nav .short{display:inline}}
 @media(max-width:830px){header .bar nav{grid-template-columns:repeat(4,minmax(0,1fr))}header .bar nav a{font-size:13px;min-height:34px;padding:5px 0}header .bar nav a svg{width:16px;height:16px}}
 @media(max-width:560px){header .bar{padding:8px;gap:6px}header .bar h1{font-size:15px;white-space:normal;line-height:1.1;max-width:160px;gap:6px}header .bar h1 svg{width:28px;flex:none}header .bar nav a{font-size:12px;gap:3px}header .bar nav a svg{display:none}header .bar .owner-actions{width:100%}header .bar #share span{display:none}}
+
+header .bar nav a{min-width:0;text-align:center;justify-content:center;line-height:1.15}
+@media(min-width:1751px){header .bar{max-width:2000px}header .bar nav a{font-size:14px;gap:4px;padding-inline:7px}}
+@media(max-width:1750px){header .bar{max-width:1400px}header .bar nav{grid-template-columns:repeat(9,minmax(0,1fr))}header .bar nav a{white-space:normal;font-size:14px;padding:8px 2px}header .bar nav a svg{width:19px;height:19px;flex-shrink:0}}
+@media(min-width:961px) and (max-width:1320px){header .bar nav .long{display:none}header .bar nav .short{display:inline}header .bar nav a{font-size:13px}}
+@media(max-width:960px){header .bar nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}header .bar nav a{font-size:13px;min-height:32px;flex-direction:row;padding:5px 2px}header .bar nav .long{display:inline}header .bar nav .short{display:none}}
+@media(max-width:570px){header .bar nav a{font-size:12px}header .bar nav a svg{display:none}header .bar nav .long{display:none}header .bar nav .short{display:inline}}

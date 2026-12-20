@@ -14,8 +14,9 @@ function rowText(row){
  const unit=perItem(row.design);
  return unit==null?'Fiyat sor':row.qty+' × '+money(unit)+' = '+money(row.qty*unit);
 }
+function hasFullPrice(){return !!rates&&cart.every(r=>perItem(r.design)!=null)}
 function totalText(){
- if(!rates)return 'Fiyat sor';
+ if(!hasFullPrice())return 'Fiyat sor';
  return money(cart.reduce((sum,r)=>sum+perItem(r.design)*r.qty,0));
 }
 function showPrices(){

@@ -10,6 +10,7 @@ function message(text){
   timer=setTimeout(()=>notice.textContent='',3200);
 }
 function selectTool(){
+  if(location.hash==='#buket')location.replace('#cerceve');
   const current=links.find(link=>link.hash===location.hash)||links[0];
   const key=current.hash.slice(1);
   const title=(current.querySelector('.long')||current).textContent.trim();
@@ -34,7 +35,7 @@ function selectTool(){
   if(window.editors[key])install();
   else{
     const script=document.createElement('script');
-    script.src='./'+key+'.js';
+    script.src='./'+key+'.js'+(['cerceve','isimanahtar'].includes(key)?'?v=20261221a':'');
     script.onload=install;
     script.onerror=()=>{
       panel.innerHTML='<p style="text-align:center">Araç yüklenemedi. <button>Tekrar dene</button></p>';
